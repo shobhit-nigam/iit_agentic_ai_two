@@ -1,0 +1,76 @@
+
+Original text: hello
+Token IDs: [24912]
+Number of words: 1
+Number of tokens: 1
+24912 -> 'hello'
+
+Original text: Hello
+Token IDs: [13225]
+Number of words: 1
+Number of tokens: 1
+13225 -> 'Hello'
+
+Original text: HELLO
+Token IDs: [111642, 2699]
+Number of words: 1
+Number of tokens: 2
+111642 -> 'HEL'
+2699 -> 'LO'
+
+Original text:  hello
+Token IDs: [40617]
+Number of words: 1
+Number of tokens: 1
+40617 -> ' hello'
+
+Original text: Machine Learning
+Token IDs: [25519, 25392]
+Number of words: 2
+Number of tokens: 2
+25519 -> 'Machine'
+25392 -> ' Learning'
+
+Original text: MachineLearning
+Token IDs: [25519, 54609]
+Number of words: 1
+Number of tokens: 2
+25519 -> 'Machine'
+54609 -> 'Learning'
+
+Original text: AI AI AI AI AI
+Token IDs: [17527, 20837, 20837, 20837, 20837]
+Number of words: 5
+Number of tokens: 5
+17527 -> 'AI'
+20837 -> ' AI'
+20837 -> ' AI'
+20837 -> ' AI'
+20837 -> ' AI'
+
+Original text: 😊😊😊
+Token IDs: [102630, 102630, 102630]
+Number of words: 1
+Number of tokens: 3
+102630 -> '😊'
+102630 -> '😊'
+102630 -> '😊'
+
+Original text: नमस्ते
+Token IDs: [998, 1637, 14681, 628]
+Number of words: 1
+Number of tokens: 4
+998 -> 'न'
+1637 -> 'म'
+14681 -> 'स्त'
+628 -> 'े'
+
+Original text: print("Hello World")
+Token IDs: [1598, 568, 13225, 5922, 1405]
+Number of words: 2
+Number of tokens: 5
+1598 -> 'print'
+568 -> '("'
+13225 -> 'Hello'
+5922 -> ' World'
+1405 -> '")'

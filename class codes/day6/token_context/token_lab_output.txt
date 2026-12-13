@@ -1,0 +1,5 @@
+OpenAI model: gpt-4.1-mini
+
+0 Connect | 1 Full history | 2 Recent history | 3 Relevant record
+4 Short output | 5 Larger output | Q Quit
+Choose a run: 

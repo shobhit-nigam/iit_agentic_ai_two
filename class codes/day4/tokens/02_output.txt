@@ -1,0 +1,96 @@
+
+============================================================
+Maximum output tokens: 20
+A car engine typically works on the **four-stroke cycle**, also known as the **Otto
+Input tokens: 22
+Output tokens: 20
+Total tokens: 42
+Status: incomplete
+Incomplete details: IncompleteDetails(reason='max_output_tokens')
+Time: 3.04 seconds
+
+============================================================
+Maximum output tokens: 50
+A car engine typically works on the **four-stroke cycle**, also known as the **Otto cycle**. This cycle converts fuel into mechanical energy to power the car. The four stages are:
+
+### 1. **Intake Stroke**
+-
+Input tokens: 22
+Output tokens: 50
+Total tokens: 72
+Status: incomplete
+Incomplete details: IncompleteDetails(reason='max_output_tokens')
+Time: 1.36 seconds
+
+============================================================
+Maximum output tokens: 100
+A car engine typically works on the **four-stroke cycle**, also known as the **Otto cycle**. This cycle converts fuel into mechanical energy to power the car. The four stages are:
+
+### 1. **Intake Stroke**
+- The intake valve opens.
+- The piston moves down inside the cylinder.
+- This creates a vacuum that draws in a mixture of air and fuel into the combustion chamber.
+
+### 2. **Compression Stroke**
+- The intake valve closes.
+- The piston
+Input tokens: 22
+Output tokens: 100
+Total tokens: 122
+Status: incomplete
+Incomplete details: IncompleteDetails(reason='max_output_tokens')
+Time: 2.78 seconds
+
+============================================================
+Maximum output tokens: 500
+A car engine typically works on the **four-stroke cycle**, also known as the **Otto cycle**. This cycle converts fuel into mechanical energy to power the car. The four stages are:
+
+### 1. **Intake Stroke**
+- The intake valve opens.
+- The piston moves down inside the cylinder.
+- This creates a vacuum that draws in a mixture of air and fuel into the combustion chamber.
+
+**Example:** Imagine pulling air and gasoline vapor into a syringe by pulling the plunger down.
+
+---
+
+### 2. **Compression Stroke**
+- The intake valve closes.
+- The piston moves back up, compressing the air-fuel mixture.
+- Compressing the mixture makes it more volatile and ready for ignition.
+
+**Example:** Like pushing the plunger of the syringe back up, compressing the air inside.
+
+---
+
+### 3. **Power (Combustion) Stroke**
+- A spark plug ignites the compressed air-fuel mixture.
+- The explosion forces the piston down.
+- This downward motion turns the crankshaft, producing mechanical power.
+
+**Example:** Like a small controlled explosion pushing the plunger down with force.
+
+---
+
+### 4. **Exhaust Stroke**
+- The exhaust valve opens.
+- The piston moves back up again.
+- This pushes the burnt gases out of the cylinder through the exhaust valve.
+
+**Example:** Like pushing the plunger up to expel used air out of the syringe.
+
+---
+
+### Summary:
+- The piston moves up and down inside the cylinder.
+- Valves open and close to let air-fuel in and exhaust out.
+- The spark plug ignites the mixture to create power.
+- This cycle repeats rapidly to keep the engine running.
+
+This is how the engine converts fuel into the mechanical energy that moves your car!
+Input tokens: 22
+Output tokens: 359
+Total tokens: 381
+Status: completed
+Incomplete details: None
+Time: 4.17 seconds
